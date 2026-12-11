@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "project": {
+    "root": "/srv/work/msi/justin-sun-prize/verify-000264/checkout",
+    "repository": "https://github.com/lluiseriksson/jsp-000264-lean",
+    "commit": "4e9ca499a3b4087431e40f09b0cb88df308d0ea7",
+    "toolchain": "leanprover/lean4:v4.34.1"
+  },
+  "problems": [
+    {
+      "id": "JSP-000264",
+      "source": "https://www.erdosproblems.com/318",
+      "requirements": [
+        {
+          "id": "erdos_318_infinite_AP",
+          "description": "Every infinite arithmetic progression A in N satisfies property P1: every nonconstant sign assignment f : A \\ {0} -> {-1, 1} admits a nonempty finite subset S <= A \\ {0} with sum_{n in S} f(n) / n = 0.",
+          "targets": [
+            "erdos_318_infinite_AP"
+          ],
+          "coverage": "full",
+          "evidence": "Verified against R. Sattler (1982), Nieuw Arch. Wiskd. (3) 30, pp. 183 to 192, Daniel Larsen (2026) Theorem 4, and FormalConjectures/ErdosProblems/318.lean. Proved in JSP000264/InfiniteAP.lean."
+        },
+        {
+          "id": "erdos_318_parts_i",
+          "description": "There exists a set A <= N of positive natural density failing property P1.",
+          "targets": [
+            "erdos_318_parts_i"
+          ],
+          "coverage": "full",
+          "evidence": "Verified against Erdos and Straus (1975), Sattler (1975), and FormalConjectures/ErdosProblems/318.lean. Proved in JSP000264/Defs.lean via A = insert 2 {n | Odd n} of density 1/2."
+        },
+        {
+          "id": "erdos_318_parts_ii",
+          "description": "The set of perfect squares greater than 1 satisfies property P1.",
+          "targets": [
+            "erdos_318_parts_ii"
+          ],
+          "coverage": "full",
+          "evidence": "Verified against Daniel Larsen (2026), Sufficiently abundant numbers are pseudoperfect, Theorems 4 and 6 (pp. 5 to 9), and FormalConjectures/ErdosProblems/318.lean. Proved in JSP000264/Squares.lean."
+        },
+        {
+          "id": "erdos_318_contain_single_even",
+          "description": "Any infinite set A <= N containing exactly one positive even integer fails property P1.",
+          "targets": [
+            "erdos_318_contain_single_even"
+          ],
+          "coverage": "full",
+          "evidence": "Verified against Erdos and Straus (1975) and FormalConjectures/ErdosProblems/318.lean. Proved in JSP000264/Defs.lean via 2-adic valuation parity obstruction."
+        },
+        {
+          "id": "erdos_318_univ_and_odd",
+          "description": "Both Set.univ and the set of odd natural numbers satisfy property P1.",
+          "targets": [
+            "erdos_318_univ",
+            "erdos_318_odd"
+          ],
+          "coverage": "full",
+          "evidence": "Verified against Erdos and Straus (1975), Sattler (1975), and FormalConjectures/ErdosProblems/318.lean. Proved in JSP000264/InfiniteAP.lean as corollaries of erdos_318_infinite_AP."
+        },
+        {
+          "id": "erdos_318_squares",
+          "description": "The full set of perfect squares {n | IsSquare n} fails property P1.",
+          "targets": [
+            "erdos_318_squares"
+          ],
+          "coverage": "full",
+          "evidence": "Verified against FormalConjectures/ErdosProblems/318.lean. Proved in JSP000264/Defs.lean via telescoping bound sum_{k >= 2} 1/k^2 <= 3/4 < 1."
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "erdos_318_infinite_AP",
+      "problem": "JSP-000264",
+      "role": "theorem",
+      "module": "JSP000264.InfiniteAP",
+      "source": "JSP000264/InfiniteAP.lean",
+      "declaration": "JSP000264.erdos_318_infinite_AP"
+    },
+    {
+      "id": "erdos_318_parts_i",
+      "problem": "JSP-000264",
+      "role": "theorem",
+      "module": "JSP000264.Defs",
+      "source": "JSP000264/Defs.lean",
+      "declaration": "JSP000264.erdos_318_parts_i"
+    },
+    {
+      "id": "erdos_318_parts_ii",
+      "problem": "JSP-000264",
+      "role": "theorem",
+      "module": "JSP000264.Squares",
+      "source": "JSP000264/Squares.lean",
+      "declaration": "JSP000264.erdos_318_parts_ii"
+    },
+    {
+      "id": "erdos_318_contain_single_even",
+      "problem": "JSP-000264",
+      "role": "theorem",
+      "module": "JSP000264.Defs",
+      "source": "JSP000264/Defs.lean",
+      "declaration": "JSP000264.erdos_318_contain_single_even"
+    },
+    {
+      "id": "erdos_318_univ",
+      "problem": "JSP-000264",
+      "role": "theorem",
+      "module": "JSP000264.InfiniteAP",
+      "source": "JSP000264/InfiniteAP.lean",
+      "declaration": "JSP000264.erdos_318_univ"
+    },
+    {
+      "id": "erdos_318_odd",
+      "problem": "JSP-000264",
+      "role": "theorem",
+      "module": "JSP000264.InfiniteAP",
+      "source": "JSP000264/InfiniteAP.lean",
+      "declaration": "JSP000264.erdos_318_odd"
+    },
+    {
+      "id": "erdos_318_squares",
+      "problem": "JSP-000264",
+      "role": "theorem",
+      "module": "JSP000264.Defs",
+      "source": "JSP000264/Defs.lean",
+      "declaration": "JSP000264.erdos_318_squares"
+    }
+  ]
+}

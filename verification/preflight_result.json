@@ -1,0 +1,27 @@
+{
+  "ready_for_target_checks": true,
+  "issues": [],
+  "head": "4e9ca499a3b4087431e40f09b0cb88df308d0ea7",
+  "git_status": "",
+  "toolchain_file": "leanprover/lean4:v4.34.1",
+  "file_sha256": {
+    "JSP000264/Defs.lean": "dd6acf6df96eb8c0a7aa9fddcc723a228ac667d558d46b1f716a4f985f7aa5bc",
+    "JSP000264/InfiniteAP.lean": "a73a6f5b7b3cb6ac221fd834b15855bd2e8bddb32686fd927c4d635fd3af5637",
+    "JSP000264/Squares.lean": "a4820e43e3c7a379091b38e43de80093e10b492226512a8fa7030996bc4e99f5",
+    "lake-manifest.json": "088c11f204b434bd53541ce34f162849449f42cef6976eb002cac8c7c60df8fa",
+    "lakefile.lean": null,
+    "lakefile.toml": "cb978ae2bca96678588747acb1bf6785608c79e2117e519a990d7297df322b76",
+    "lean-toolchain": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b"
+  },
+  "manual_preconditions": [
+    "isolation and resource limits established",
+    "clean source build and trusted cache provenance recorded",
+    "actual dependency SHAs match fixed evidence",
+    "tool binaries are trusted and match the pinned toolchain",
+    "all untracked inputs and module/source mappings reviewed"
+  ],
+  "checker_compatibility": "not_probed; inspect pinned checker separately",
+  "manifest_sha256": "2bffdabe1db94540151cfdc42f878b6c93b48419f2133287bcb5eedd3a28a54a",
+  "script_sha256": "5db45dddcb4d588bc27e7c7161fbca5cedaa3e73e1c40843d21f5a214323cd07",
+  "exit_code": 0
+}
